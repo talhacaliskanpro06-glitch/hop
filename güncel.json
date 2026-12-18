@@ -1,0 +1,10 @@
+{
+  "surum": "1.0.0",
+  "min_surum": "1.0.0",
+  "indir": "https://github.com/KULLANICI/DEPO/releases/latest",
+  "duyuru": "Hoş geldin!",
+  "sunucu": "wss://ad.onrender.com/ws",
+  "kazanc_carpan": 1,
+  "bakim": false,
+  "fiyatlar": {"yuz2": 300}
+}
